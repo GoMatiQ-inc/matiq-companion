@@ -443,3 +443,101 @@ body.chat-view {height:100vh;overflow:hidden}
 
 .chat-view header>strong {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chat-view header .badge {flex:none;margin-left:20px}
+
+
+/* ---------- MatiQ Liquid Glass theme overrides ---------- */
+:root {
+  background: var(--mq-bg-0, #ffffff);
+  color: var(--mq-fg-0, #1b1d21);
+}
+html[data-platform="darwin"],
+html[data-platform="darwin"] body {
+  background: transparent;
+}
+button {
+  background: var(--mq-btn-bg, rgba(255, 255, 255, 0.65));
+  border-color: var(--mq-line, #dcdee3);
+  border-radius: var(--mq-radius-btn, 10px);
+  color: var(--mq-fg-0, #1b1d21);
+}
+button:hover:not(:disabled) {
+  background: var(--mq-btn-hover, rgba(20, 40, 80, 0.07));
+}
+button.primary {
+  background: var(--mq-signal-fill, #2f7af0);
+  color: #ffffff;
+  border-color: transparent;
+}
+.badge {
+  background: var(--mq-active-tint, rgba(50, 130, 255, 0.14));
+  color: var(--mq-signal-text, #1f5fcc);
+  border-radius: var(--mq-radius-chip, 8px);
+}
+.panel {
+  background: var(--mq-card-bg, rgba(255, 255, 255, 0.56));
+  border-color: var(--mq-line, #dcdee3);
+  border-radius: var(--mq-radius-card, 13px);
+  box-shadow: var(--mq-glass-rim, none);
+}
+input:not([type="checkbox"]),
+select,
+textarea {
+  background: var(--mq-input-bg, rgba(255, 255, 255, 0.62));
+  border-color: var(--mq-line, #dcdee3);
+  color: var(--mq-fg-0, #1b1d21);
+  border-radius: var(--mq-radius-btn, 10px);
+}
+.error {
+  background: color-mix(in srgb, var(--mq-state-crit, #c0453c) 14%, transparent);
+  color: var(--mq-state-crit, #c0453c);
+  border: 1px solid color-mix(in srgb, var(--mq-state-crit, #c0453c) 32%, transparent);
+  border-radius: var(--mq-radius-btn, 10px);
+}
+.chat-layout .message.user {
+  background: var(--mq-fill-2, rgba(20, 40, 80, 0.08));
+  border: 1px solid var(--mq-line, #dcdee3);
+  color: var(--mq-fg-0, #1b1d21);
+}
+.composer,
+.chat-layout .composer {
+  background: var(--mq-input-bg, rgba(255, 255, 255, 0.62));
+  border: 1px solid var(--mq-line-strong, #c7cad1);
+  border-radius: var(--mq-radius-modal, 18px);
+  box-shadow: var(--mq-glass-rim, none), var(--mq-glass-lift, none);
+}
+.chat-layout .composer:focus-within {
+  border-color: var(--mq-signal, #3282ff);
+  box-shadow: 0 0 0 2px var(--mq-signal-glow, rgba(50, 130, 255, 0.2)), var(--mq-glass-rim, none);
+}
+.chat-layout .composer textarea {
+  background: transparent;
+  color: var(--mq-fg-0, #1b1d21);
+}
+.composer-controls .send-button {
+  background: var(--mq-signal-fill, #2f7af0);
+  color: #ffffff;
+}
+.composer-hint {
+  color: var(--mq-fg-2, #666c75);
+}
+.permissions-panel {
+  background: var(--mq-glass-sheen, none), var(--mq-glass-menu, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--mq-glass-filter, blur(32px));
+  -webkit-backdrop-filter: var(--mq-glass-filter, blur(32px));
+  border: 1px solid var(--mq-line-strong, #c7cad1);
+  box-shadow: var(--mq-glass-edge, none), var(--mq-glass-drop, none);
+  color: var(--mq-fg-0, #1b1d21);
+}
+.attachment {
+  background: var(--mq-fill-1, rgba(20, 40, 80, 0.05));
+  border-color: var(--mq-line, #dcdee3);
+}
+.sidebar #nav > button:first-child {
+  background: var(--mq-fill-1, rgba(20, 40, 80, 0.05));
+  border: 1px solid var(--mq-line-strong, #c7cad1);
+  color: var(--mq-fg-0, #1b1d21);
+}
+.sidebar nav button.active {
+  background: var(--mq-active-tint, rgba(50, 130, 255, 0.14));
+  color: var(--mq-fg-0, #1b1d21);
+}
